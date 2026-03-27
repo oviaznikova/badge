@@ -3,19 +3,8 @@
   "builds": [
     {
       "src": "api/*.go",
-      "use": "@now/go"
+      "use": "@vercel/go"
     }
-  ],
-  "github": {
-    "silent": true
-  },
-  "env": {
-    "SNYK_API_KEY": "@api-key",
-    "SNYK_ORG_ID": "@org-id"
-  },
-  "public": false,
-  "regions": [
-    "bom1"
   ],
   "routes": [
     {
